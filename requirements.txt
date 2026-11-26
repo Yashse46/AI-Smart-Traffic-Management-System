@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+streamlit>=1.40
+pandas>=2.2
+plotly
+mysql-connector-python
+numpy
